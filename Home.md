@@ -1,12 +1,12 @@
-# Laboratorio 1
+## Laboratorio 1
 
-## Profesor: Milton Alfonso Martínez Negrete
+### Profesor: Milton Alfonso Martínez Negrete
 
-## Integrantes
-## Juan Jose Vasquez
-## Sebastian Giraldo
-## Santiago Alvarez
-## Yesid Rivera
+### Integrantes
+### Juan Jose Vasquez
+### Sebastian Giraldo
+### Santiago Alvarez
+### Yesid Rivera
 
 ### 1. Asigne a una variable llamada U el numero 318
 u <- 318
